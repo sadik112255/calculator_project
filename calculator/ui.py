@@ -16,6 +16,9 @@ def display_menu():
     print("  4. Division (/)")
     print("  5. Exponentiation (^)")
     print("  6. Modulus (%)")
+    print("  7. Square Root (√x)")
+    print("  8. Percentage (%)")
+    print("  9. Factorial (n!)")
     print("  0. Exit")
 
 
