@@ -57,3 +57,6 @@ def factorial(n: int) -> int:
         raise ValueError("Factorial requires a non-negative integer.")
     return math.factorial(int(n))
 
+def calculate_percentage(value: float, percentage: float) -> float:
+    """Return the given percentage of a value."""
+    return (value * percentage) / 100
