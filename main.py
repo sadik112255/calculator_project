@@ -11,7 +11,7 @@ from calculator.operations import (
     power,
     modulus,
     square_root,
-    percentage,
+    calculate_percentage,
     factorial,
 )
 from calculator.ui import display_banner, display_menu, get_number_input
@@ -52,7 +52,7 @@ def main():
                     res = modulus(num1, num2)
                     print(f"Result: {num1} % {num2} = {res}")
                 elif choice == "8":
-                    res = percentage(num1, num2)
+                    res = calculate_percentage(num1, num2)
                     print(f"Result: {num2}% of {num1} = {res}")
             except ValueError as e:
                 print(f"Error: {e}")

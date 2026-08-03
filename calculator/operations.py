@@ -46,9 +46,9 @@ def square_root(a: float) -> float:
     return math.sqrt(a)
 
 
-def percentage(total: float, percent: float) -> float:
-    """Return calculated percentage of a total number."""
-    return (total * percent) / 100.0
+def calculate_percentage(value: float, percentage: float) -> float:
+    """Return the given percentage of a value."""
+    return (value * percentage) / 100
 
 
 def factorial(n: int) -> int:
