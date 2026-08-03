@@ -34,3 +34,7 @@ def modulus(a: float, b: float) -> float:
     if b == 0:
         raise ValueError("Cannot perform modulus by zero.")
     return a % b
+
+def calculate_percentage(value: float, percentage: float) -> float:
+    """Return the given percentage of a value."""
+    return (value * percentage) / 100
